@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Creative Developer</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Portfolio</span>
+                <div class="logo-dot"></div>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <div class="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="home-container">
+                <div class="home-content">
+                    <h1 class="home-title">
+                        <span class="title-line">Hi, I'm <span class="highlight">Ramim Islam</span></span>
+                        <span class="title-line">Creative <span class="typewriter">Developer</span></span>
+                    </h1>
+                    <p class="home-subtitle">I create immersive digital experiences with cutting-edge 3D animations and interactive design.</p>
+                    <div class="home-buttons">
+                        <a href="#projects" class="btn-primary">View My Work</a>
+                        <a href="#contact" class="btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                
+                <div class="home-visual">
+                    <div class="floating-shape" id="shape1"></div>
+                    <div class="floating-shape" id="shape2"></div>
+                    <div class="floating-shape" id="shape3"></div>
+                    <div class="hero-3d-container">
+                        <canvas id="hero-3d-canvas"></canvas>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <p>Scroll to explore</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="section-header">
+                <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                <div class="section-subtitle">Get to know the person behind the code</div>
+            </div>
+            
+            <div class="about-container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Creative Developer & Digital Artist</h3>
+                        <p>I'm a passionate developer specializing in creating visually stunning and interactive web experiences. With over 5 years of experience, I blend technical expertise with artistic vision.</p>
+                        <p>My approach combines clean code, modern design principles, and cutting-edge 3D animations to create memorable digital products that engage users and deliver results.</p>
+                        
+                        <div class="about-stats">
+                            <div class="stat">
+                                <div class="stat-number" data-count="50">0</div>
+                                <div class="stat-label">Projects Completed</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number" data-count="5">0</div>
+                                <div class="stat-label">Years Experience</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number" data-count="35">0</div>
+                                <div class="stat-label">Happy Clients</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-visual">
+                        <div class="about-card">
+                            <div class="card-face card-front">
+                                <div class="card-image"></div>
+                            </div>
+                            <div class="card-face card-back">
+                                <h4>Always Learning</h4>
+                                <p>Continuously exploring new technologies and design trends to stay at the forefront of web development.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="section-header">
+                <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+                <div class="section-subtitle">Technologies I work with</div>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skills-visual">
+                    <div class="orbital-system">
+                        <div class="orbital-center">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="orbit orbit-1">
+                            <div class="orbital-item" data-skill="HTML5">
+                                <i class="fab fa-html5"></i>
+                            </div>
+                        </div>
+                        <div class="orbit orbit-2">
+                            <div class="orbital-item" data-skill="CSS3">
+                                <i class="fab fa-css3-alt"></i>
+                            </div>
+                            <div class="orbital-item" data-skill="JavaScript">
+                                <i class="fab fa-js"></i>
+                            </div>
+                        </div>
+                        <div class="orbit orbit-3">
+                            <div class="orbital-item" data-skill="Three.js">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="orbital-item" data-skill="Node.js">
+                                <i class="fab fa-node-js"></i>
+                            </div>
+                            <div class="orbital-item" data-skill="Git">
+                                <i class="fab fa-git-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skills-content">
+                    <div class="skills-categories">
+                        <div class="category">
+                            <h3>Frontend Development</h3>
+                            <div class="skill-bar">
+                                <div class="skill-name">HTML/CSS</div>
+                                <div class="skill-progress" data-width="95">
+                                    <div class="skill-fill"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-name">JavaScript</div>
+                                <div class="skill-progress" data-width="90">
+                                    <div class="skill-fill"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-name">3D Animations</div>
+                                <div class="skill-progress" data-width="85">
+                                    <div class="skill-fill"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="category">
+                            <h3>Backend Development</h3>
+                            <div class="skill-bar">
+                                <div class="skill-name">Node.js</div>
+                                <div class="skill-progress" data-width="88">
+                                    <div class="skill-fill"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-name">Database Design</div>
+                                <div class="skill-progress" data-width="82">
+                                    <div class="skill-fill"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-name">API Development</div>
+                                <div class="skill-progress" data-width="90">
+                                    <div class="skill-fill"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="section-header">
+                <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+                <div class="section-subtitle">Recent work and case studies</div>
+            </div>
+            
+            <div class="projects-container">
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web Apps</button>
+                    <button class="filter-btn" data-filter="3d">3D Experiences</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile</button>
+                </div>
+                
+                <div class="projects-grid">
+                    <div class="project-card" data-category="web">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <h4>E-Commerce Platform</h4>
+                                <p>Full-stack e-commerce solution with 3D product visualization</p>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>ShopSphere 3D</h3>
+                            <p>Interactive shopping experience with 3D product models and AR preview.</p>
+                            <div class="project-tags">
+                                <span>JavaScript</span>
+                                <span>Three.js</span>
+                                <span>Node.js</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card" data-category="3d">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <h4>Architecture Visualization</h4>
+                                <p>Interactive 3D building exploration tool</p>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>ArchViz Pro</h3>
+                            <p>Real-time 3D architecture visualization platform for virtual property tours.</p>
+                            <div class="project-tags">
+                                <span>Three.js</span>
+                                <span>WebGL</span>
+                                <span>Blender</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card" data-category="mobile">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <h4>Fitness App</h4>
+                                <p>Mobile fitness tracker with 3D exercise animations</p>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>FitMotion 3D</h3>
+                            <p>Fitness application featuring 3D animated exercise guides and progress tracking.</p>
+                            <div class="project-tags">
+                                <span>React Native</span>
+                                <span>Three.js</span>
+                                <span>Firebase</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+                <div class="section-subtitle">Let's discuss your next project</div>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>ramimshawon158@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>01935241784</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Dhaka-1216 , Bangladesh</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            <div class="underline"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            <div class="underline"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                            <div class="underline"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                            <div class="underline"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary submit-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                        
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span>Portfolio</span>
+                <div class="logo-dot"></div>
+            </div>
+            <p class="footer-text">Creating digital experiences that inspire and engage.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <p class="copyright">© 2023 Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="3d-animations.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
